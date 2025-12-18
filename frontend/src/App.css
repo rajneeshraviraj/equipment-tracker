@@ -1,0 +1,18 @@
+.box {
+  max-width: 400px;
+  margin: 40px auto;
+  font-family: Arial;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px 0;
+  width: 100%;
+}
+
+li {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
